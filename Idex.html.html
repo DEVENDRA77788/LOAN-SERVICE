@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <title>લોન એપ્લિકેશન ફોર્મ</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; padding: 20px; }
+        .container { max-width: 500px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: auto; }
+        h2 { text-align: center; color: #2c3e50; }
+        label { font-weight: bold; display: block; margin-top: 15px; }
+        input, select { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #27ae60; color: white; border: none; border-radius: 5px; margin-top: 20px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #219150; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>લોન અરજી ફોર્મ</h2>
+    <form>
+        <label>ગ્રાહકનું નામ:</label>
+        <input type="text" placeholder="પૂરું નામ લખો" required>
+
+        <label>મોબાઈલ નંબર:</label>
+        <input type="tel" placeholder="99xxxxxx88" required>
+
+        <label>લોન રકમ (₹):</label>
+        <input type="number" placeholder="રકમ દાખલ કરો" required>
+
+        <label>સમયગાળો (મહિના):</label>
+        <select>
+            <option>6 મહિના</option>
+            <option>12 મહિના</option>
+            <option>24 મહિના</option>
+        </select>
+
+        <label>આધાર કાર્ડ નંબર:</label>
+        <input type="text" placeholder="0000 0000 0000" required>
+
+        <button type="submit">અરજી સબમિટ કરો</button>
+    </form>
+</div>
+
+</body>
+</html>
